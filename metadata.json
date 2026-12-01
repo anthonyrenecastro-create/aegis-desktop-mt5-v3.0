@@ -1,0 +1,6 @@
+{
+  "name": "DeskPilot MT5",
+  "description": "Windows desktop AI UI automation bridge for GPT-4o, Claude Computer Use, and Gemini to inspect and execute trades directly on MetaTrader 5 UI elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

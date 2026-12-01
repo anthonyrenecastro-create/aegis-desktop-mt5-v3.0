@@ -1,0 +1,48 @@
+
+appId: com.axiomzetainnovations.aegisdesk.mt5
+productName: AegisDesk MT5
+copyright: Copyright © 2026 Axiom Zeta Innovations LLC. All Rights Reserved.
+
+directories:
+  output: ../release-final
+  buildResources: ../build
+
+files:
+  - dist-electron/**/*
+  - package.json
+
+extraResources:
+  - from: ../dist
+    to: dist
+    filter:
+      - "**/*"
+  - from: ../desktop-stage/bridge
+    to: bridge
+    filter:
+      - "**/*"
+  - from: ../desktop-stage/templates
+    to: templates
+    filter:
+      - "**/*"
+  - from: ../desktop-stage/python-runtime
+    to: python-runtime
+    filter:
+      - "**/*"
+
+win:
+  target: nsis
+  artifactName: AegisDesk-MT5-Setup.exe
+  requestedExecutionLevel: asInvoker
+
+nsis:
+  warningsAsErrors: false
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: AegisDesk MT5
+  include: ../build/installer.nsh
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true

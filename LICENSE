@@ -1,0 +1,38 @@
+DeskPilot MT5 v2.1 — Sovereign Trading Copilot
+Proprietary Software License
+
+Copyright (c) 2026 Axiom Zeta Innovations LLC. All Rights Reserved.
+
+NOTICE: All source code, architecture, documentation, risk management engines,
+execution gateways, and associated modules contained in this repository
+("Software") are the proprietary intellectual property of Axiom Zeta Innovations LLC.
+
+1. Grant of Restricted License
+Subject to strict compliance with the terms herein, Axiom Zeta Innovations LLC
+grants authorized operators a non-exclusive, non-transferable, revocable license
+to install, compile, and execute the Software solely for internal trading
+operations, evaluation, and broker integration authorized by Axiom Zeta
+Innovations LLC.
+
+2. Restrictions
+Unless expressly authorized in writing by Axiom Zeta Innovations LLC, you may not:
+  a. Sublicense, sell, rent, lease, distribute, or commercially redistribute
+     the Software or derivative works to third parties.
+  b. Remove or alter copyright notices, vendor attributions, safety locks,
+     audit logging, or deterministic risk controls.
+  c. Circumvent authentication, cryptographic execution signing, replay
+     protection, or proprietary-firm compliance gates.
+
+3. Financial & Trading Risk Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, OR NON-INFRINGEMENT. TRADING FOREIGN EXCHANGE, CFDS, METALS, AND
+INDICES INVOLVES SUBSTANTIAL RISK OF LOSS AND IS NOT SUITABLE FOR ALL INVESTORS.
+STOP-LOSS ORDERS CANNOT GUARANTEE MAXIMUM REALIZED LOSSES DURING MARKET GAPS,
+ILLIQUIDITY, SLIPPAGE, OR BROKER DISRUPTION. AXIOM ZETA INNOVATIONS LLC SHALL
+NOT BE LIABLE FOR ANY TRADING LOSSES, MISSED EXECUTIONS, PROP-FIRM BREACHES,
+BROKER REJECTIONS, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE.
+
+4. Third-Party Components
+Open-source libraries used by the Software remain subject to their respective
+licenses as documented in THIRD_PARTY_LICENSES.md.
